@@ -1,0 +1,8 @@
+
+{
+  "name": "Holiday Inn Chicago – Tinley Park",
+  "description": "A luxury, immersive hospitality website for Holiday Inn Chicago – Tinley Park, featuring detailed room views, amenities, dining, and event planning.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
